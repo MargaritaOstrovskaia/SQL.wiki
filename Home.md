@@ -57,10 +57,10 @@ The Ships relation holds information about the ship name, the name of its corres
 The Battles relation contains names and dates of battles the ships participated in, and the Outcomes relation - the battle result for a given ship (may be sunk, damaged, or OK, the last value meaning the ship survived the battle unharmed). 
 
 _Notes:_ 
-1) The Outcomes relation may contain ships not present in the Ships relation. 
-2) A ship sunk can’t participate in later battles. 
-3) For historical reasons, lead ships are referred to as head ships in many exercises.
-4) A ship found in the Outcomes table but not in the Ships table is still considered in the database. 
+* The Outcomes relation may contain ships not present in the Ships relation. 
+* A ship sunk can’t participate in later battles. 
+* For historical reasons, lead ships are referred to as head ships in many exercises.
+* A ship found in the Outcomes table but not in the Ships table is still considered in the database. 
 This is true even if it is sunk.
 
 ***
